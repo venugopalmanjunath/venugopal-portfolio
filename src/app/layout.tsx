@@ -15,8 +15,30 @@ const fragment = Fragment_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Venugopal | Frontend Developer",
-  description: "Building Beyond Possible.",
+  title: "Venugopal | Frontend Developer & Design Craftsperson",
+  description: "Building useful products, experimenting with emerging technology, and turning the process into stories worth sharing.",
+  openGraph: {
+    title: "Venugopal | Portfolio",
+    description: "Building Beyond Possible.",
+    url: "https://yourdomain.com", // 👈 Replace 'yourdomain.com' with your actual domain
+    siteName: "Venugopal Portfolio",
+    images: [
+      {
+        url: "/images/Base_image_desktop.png",
+        width: 1200,
+        height: 630,
+        alt: "Venugopal Portfolio Preview",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Venugopal | Frontend Developer & Design Craftsperson",
+    description: "Building Beyond Possible.",
+    images: ["/images/Base_image_desktop.png"],
+  },
 };
 
 export default function RootLayout({

@@ -1,3 +1,4 @@
 name = "venugopal-portfolio"
+pages_build_output_dir = ".vercel/output/static"
 compatibility_date = "2026-07-27"
 compatibility_flags = ["nodejs_compat"]
