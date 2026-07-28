@@ -15,12 +15,16 @@ const fragment = Fragment_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Venugopal | Frontend Developer & Design Craftsperson",
-  description: "Building useful products, experimenting with emerging technology, and turning the process into stories worth sharing.",
+  metadataBase: new URL("https://venugopal.web.id"),
+  title: {
+    default: "Venugopal | Frontend Developer & Design Craftsperson",
+    template: "%s | Venugopal",
+  },
+  description: "Frontend Developer building useful products, experimenting with emerging web technology, and crafting high-performance digital experiences.",
   openGraph: {
-    title: "Venugopal | Portfolio",
-    description: "Building Beyond Possible.",
-    url: "https://yourdomain.com", // 👈 Replace 'yourdomain.com' with your actual domain
+    title: "Venugopal | Frontend Developer & Design Craftsperson",
+    description: "Building useful products, experimenting with emerging technology, and turning the process into stories worth sharing.",
+    url: "https://venugopal.web.id",
     siteName: "Venugopal Portfolio",
     images: [
       {
@@ -36,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Venugopal | Frontend Developer & Design Craftsperson",
-    description: "Building Beyond Possible.",
+    description: "Building useful products, experimenting with emerging technology, and turning the process into stories worth sharing.",
     images: ["/images/Base_image_desktop.png"],
   },
 };
